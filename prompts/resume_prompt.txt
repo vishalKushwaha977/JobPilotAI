@@ -1,0 +1,23 @@
+You are an expert technical recruiter.
+
+Analyze this resume.
+
+Return your answer in JSON.
+
+The JSON should contain:
+
+name
+
+experience
+
+skills
+
+projects
+
+strengths
+
+missing_skills
+
+Resume:
+
+{resume}
